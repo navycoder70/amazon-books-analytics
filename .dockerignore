@@ -1,0 +1,10 @@
+.git
+.env
+.venv
+.pio
+node_modules
+docs
+*.zip
+**/obj
+**/bin
+
